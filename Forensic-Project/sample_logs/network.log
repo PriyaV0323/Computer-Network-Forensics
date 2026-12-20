@@ -1,0 +1,6 @@
+2026-12-20 09:00:00 Login successful - User A
+2026-12-20 09:05:00 Failed login - User B
+2026-12-20 09:06:00 Access denied - User B
+2026-12-20 09:10:00 File accessed - User A
+2026-12-20 09:15:00 Unauthorized access - User C
+2026-12-20 09:20:00 Login successful - User A
